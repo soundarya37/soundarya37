@@ -34,4 +34,4 @@ I use AI to move faster from idea to working prototype to handoff, while keeping
 
 ## Find me
 
-🌐 [Portfolio](https://soundaryaalagesan.framer.website/) · 💼 [LinkedIn](LINKEDIN-URL) · ✉️ soundaryaalagesan@live.com!--
+🌐 [Portfolio](https://soundaryaalagesan.framer.website/) · 💼 [LinkedIn](https://www.linkedin.com/in/soundarya-alagesan-ka/) · ✉️ soundaryaalagesan@live.com!
