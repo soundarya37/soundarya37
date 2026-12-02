@@ -16,7 +16,7 @@
 | Project | What it is | Built with |
 |---|---|---|
 | **[TinyTutor](https://tiny-tutor.lovable.app/)** | Micro-learning platform for AI and vibe coding. Prototyped at the SheBuilds hackathon, then shipped to production. | Lovable → Vercel, Supabase |
-| **[AI Glossary]([LINK](https://soundarya37.github.io/AI-Glossary/ai_glossary_v2.html))** | Plain-language directory of AI terms, from the Turing Test to the Model Context Protocol, with links to official learning programs. | Claude Code, HTML/JS   |
+| **[AI Glossary](https://soundarya37.github.io/AI-Glossary/ai_glossary_v2.html)** | Plain-language directory of AI terms, from the Turing Test to the Model Context Protocol, with links to official learning programs. | Claude Code, HTML/JS   |
 | **[Mudra Motion](https://soundarya37.github.io/dance-mudra/mudra-motion-v2.html)** | Generative art tool that turns classical Indian dance hand gestures into animated flow-field patterns. | Claude Code, vanilla JS |
 | **[Ezhuthu Explorer](https://soundarya37.github.io/ezhuthu-explorer/ezhuthu-explorer.html)** | Interactive tool that breaks Tamil words into their letter components for script learners. | Claude Code, vanilla JS |
 
